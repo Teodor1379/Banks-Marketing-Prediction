@@ -32,9 +32,9 @@
 
 С 10% от обажданията се хващат 41% от депозитите, а с 20% – 58%.
 
-![gains_curve](Figures/gains_curve.png)
+![gains_curve](Figures/Images_011.png)
 
-![permutation_importance](Figures/permutation_importance.png)
+![permutation_importance](Figures/Images_014.png)
 
 ## Ограничения
 
