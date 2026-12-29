@@ -1,0 +1,34 @@
+{
+    "feature": "missingindicator_pdays",
+    "threshold": 0.5000000197259936,
+    "samples": 35009,
+    "rate": 0.49999999999984046,
+    "left": {
+        "feature": "previous",
+        "threshold": 1.499999992101758,
+        "samples": 1299,
+        "rate": 0.9322253111893605,
+        "left": {
+            "samples": 737,
+            "rate": 0.9206559009216796
+        },
+        "right": {
+            "samples": 562,
+            "rate": 0.9457063620391339
+        }
+    },
+    "right": {
+        "feature": "contact_telephone",
+        "threshold": 0.5,
+        "samples": 33710,
+        "rate": 0.4453046425862996,
+        "left": {
+            "samples": 20983,
+            "rate": 0.5176355139470582
+        },
+        "right": {
+            "samples": 12727,
+            "rate": 0.28112644619166904
+        }
+    }
+}

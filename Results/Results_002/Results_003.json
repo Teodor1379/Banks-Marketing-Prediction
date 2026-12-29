@@ -1,0 +1,13 @@
+{
+    "distinct_values": {
+        "emp.var.rate": 10,
+        "cons.price.idx": 26,
+        "cons.conf.idx": 26,
+        "euribor3m": 305,
+        "nr.employed": 11
+    },
+    "euribor_first": 4.856346,
+    "euribor_last": 0.879673,
+    "rate_first": 0.0294,
+    "rate_last": 0.3474
+}

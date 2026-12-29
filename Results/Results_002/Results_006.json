@@ -1,0 +1,32 @@
+{
+    "LogisticRegression": {
+        "C": 0.01
+    },
+    "KNeighbors": {
+        "n_neighbors": 300,
+        "weights": "uniform"
+    },
+    "DecisionTree": {
+        "max_depth": 14,
+        "min_samples_leaf": 500
+    },
+    "RandomForest": {
+        "max_depth": 14,
+        "min_samples_leaf": 20
+    },
+    "GaussianNB": {
+        "var_smoothing": 0.01
+    },
+    "HistGradientBoosting": {
+        "learning_rate": 0.01,
+        "max_iter": 400,
+        "max_leaf_nodes": 31
+    },
+    "MLP": {
+        "alpha": 1.0,
+        "hidden_layer_sizes": [
+            128,
+            64
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+record,age,job,contact,month,campaign,previous,poutcome,actual,predicted,probability,correct
+28169,37,blue-collar,cellular,apr,2,1,failure,1,0,0.8001217699205827,False
+36365,33,admin.,cellular,jun,1,0,nonexistent,0,1,0.8057683788731902,False
+13130,53,admin.,cellular,jul,1,0,nonexistent,0,1,0.5059149693371968,False
+6678,41,management,telephone,may,1,0,nonexistent,1,0,0.7761758091411985,False
+31981,44,blue-collar,cellular,may,3,0,nonexistent,1,0,0.7204398531749532,False
+13688,30,admin.,telephone,jul,1,0,nonexistent,0,0,0.7100540535442705,True
+20133,32,admin.,cellular,aug,1,0,nonexistent,0,0,0.6187399124159269,True
+9472,29,self-employed,telephone,jun,10,0,nonexistent,0,0,0.7435207903707604,True
+294,37,technician,telephone,may,2,0,nonexistent,0,0,0.8001968713196758,True
+768,38,technician,telephone,may,2,0,nonexistent,0,0,0.7621800194548507,True
